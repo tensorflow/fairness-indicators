@@ -13,6 +13,7 @@
 *   Depends on `tensorflow-data-validation>=1.22.0,<1.23.0`.
 *   Depends on `tensorflow-model-analysis>=0.53.0,<0.54.0`.
 *   Depends on `protobuf>=6.31.1,<8.0.0`.
+*   Depends on `numpy>=2.0.0,<3`.
 
 ## Breaking Changes
 

@@ -44,8 +44,7 @@ REQUIRED_PACKAGES = [
     "tensorflow-model-analysis>=0.53.0,<0.54.0",
     "witwidget>=1.4.4,<2",
     "protobuf>=6.31.1,<8.0.0",
-    "numpy>=1.23.5,<2.0.0; python_version < '3.13'",
-    "numpy>=2.1.0; python_version >= '3.13'",
+    "numpy>=2.0.0,<3",
 ]
 
 TEST_PACKAGES = [
