@@ -19,8 +19,8 @@ import sys
 
 from setuptools import find_packages, setup
 
-if sys.version_info >= (3, 14):
-    sys.exit("Sorry, Python >= 3.14 is not supported")
+if sys.version_info >= (3, 15):
+    sys.exit("Sorry, Python >= 3.15 is not supported")
 
 
 def select_constraint(default, nightly=None, git_master=None):
@@ -37,14 +37,13 @@ def select_constraint(default, nightly=None, git_master=None):
 
 
 REQUIRED_PACKAGES = [
-    "protobuf>=6.0.0,<7.0.0",
-    "tensorboard>=2.21.0,<2.22.0",
-    "tensorflow>=2.21,<2.22",
-    "tf-keras>=2.21,<2.22",
-    "tensorflow-model-analysis>=0.52,<0.53",
+    "protobuf>=6.31.1,<8.0.0",
+    "tensorboard>=2.22.0,<2.23.0",
+    "tensorflow>=2.22,<2.23",
+    "tf-keras>=2.22,<2.23",
+    "tensorflow-model-analysis>=0.53,<0.54",
     "werkzeug<2",
-    "numpy>=1.23.5,<2.0.0; python_version < '3.13'",
-    "numpy>=2.1.0; python_version >= '3.13'",
+    "numpy>=2.0.0,<3",
 ]
 
 TEST_PACKAGES = [
@@ -96,6 +95,7 @@ setup(
         "Programming Language :: Python :: 3.11",
         "Programming Language :: Python :: 3.12",
         "Programming Language :: Python :: 3.13",
+        "Programming Language :: Python :: 3.14",
         "Programming Language :: Python :: 3 :: Only",
         "Topic :: Scientific/Engineering",
         "Topic :: Scientific/Engineering :: Mathematics",

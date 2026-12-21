@@ -4,11 +4,24 @@
 
 ## Major Features and Improvements
 
+*   Added support for Python 3.14.
+
 ## Bug Fixes and Other Changes
+
+*   Depends on `tensorflow>=2.22,<2.23`.
+*   Depends on `tensorboard>=2.22.0,<2.23.0` and `tf-keras>=2.22,<2.23` (tensorboard plugin).
+*   Depends on `tensorflow-data-validation>=1.22.0,<1.23.0`.
+*   Depends on `tensorflow-model-analysis>=0.53.0,<0.54.0`.
+*   Depends on `protobuf>=6.31.1,<8.0.0`.
+*   Depends on `numpy>=2.0.0,<3`.
 
 ## Breaking Changes
 
+*   N/A
+
 ## Deprecations
+
+*   N/A
 
 # Version 0.52.0
 

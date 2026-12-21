@@ -101,7 +101,7 @@ other *untested* combinations may also work.
 
 |tensorboard-plugin                                                                                           | tensorflow    | tensorflow-model-analysis |
 |-------------------------------------------------------------------------------------------------------------|---------------|---------------------------|
-|[GitHub master](https://github.com/tensorflow/fairness-indicators/blob/master/tensorboard_plugin/README.md)  | nightly (2.x) | 0.52.0                    |
+|[GitHub master](https://github.com/tensorflow/fairness-indicators/blob/master/tensorboard_plugin/README.md)  | nightly (2.x) | 0.53.0                    |
 |[v0.52.0](https://github.com/tensorflow/fairness-indicators/blob/v0.52.0/tensorboard_plugin/README.md)       | 2.21.0        | 0.52.0                    |
 |[v0.48.0](https://github.com/tensorflow/fairness-indicators/blob/v0.48.0/tensorboard_plugin/README.md)       | 2.17.1        | 0.48.0                    |
 |[v0.47.0](https://github.com/tensorflow/fairness-indicators/blob/v0.47.0/tensorboard_plugin/README.md)       | 2.16.2        | 0.47.1                    |

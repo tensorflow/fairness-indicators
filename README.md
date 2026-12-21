@@ -85,7 +85,7 @@ other *untested* combinations may also work.
 
 |fairness-indicators                                                                        | tensorflow         | tensorflow-data-validation | tensorflow-model-analysis |
 |-------------------------------------------------------------------------------------------|--------------------|----------------------------|---------------------------|
-|[GitHub master](https://github.com/tensorflow/fairness-indicators/blob/master/RELEASE.md)  | nightly (2.x)      | 1.21.0                     | 0.52.0                    |
+|[GitHub master](https://github.com/tensorflow/fairness-indicators/blob/master/RELEASE.md)  | nightly (2.x)      | 1.22.0                     | 0.53.0                    |
 |[v0.52.0](https://github.com/tensorflow/fairness-indicators/blob/v0.52.0/RELEASE.md)       | 2.21               | 1.21.0                     | 0.52.0                    |
 |[v0.48.0](https://github.com/tensorflow/fairness-indicators/blob/v0.48.0/RELEASE.md)       | 2.17               | 1.17.0                     | 0.48.0                    |
 |[v0.47.0](https://github.com/tensorflow/fairness-indicators/blob/v0.47.0/RELEASE.md)       | 2.16               | 1.16.1                     | 0.47.1                    |
